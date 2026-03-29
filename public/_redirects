@@ -1,0 +1,2 @@
+# SPA: 모든 경로를 index.html로 (직접 URL /admin 등에서 React 앱 로드)
+/*    /index.html   200

@@ -1,0 +1,44 @@
+{
+  "name": "seongji-farm",
+  "private": true,
+  "version": "6.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:viteonly": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint src",
+    "ci": "npm run typecheck && npm run lint && npm run test && npm run build",
+    "preview": "vite preview",
+    "preview:4174": "vite preview --host --port 4174",
+    "sync-images": "node scripts/sync-farm-images-from-desktop.mjs",
+    "deploy:pack": "powershell -ExecutionPolicy Bypass -File scripts/pack-netlify-deploy.ps1",
+    "deploy:pack:distonly": "powershell -ExecutionPolicy Bypass -File scripts/pack-260329-only-dist.ps1",
+    "preview:260329": "node scripts/preview-260329-deploy.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.100.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@tailwindcss/postcss": "^4.2.2",
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.1",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^15.15.0",
+    "postcss": "^8.5.8",
+    "serve": "^14.2.6",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.7.0",
+    "typescript-eslint": "^8.57.2",
+    "vite": "^6.2.0",
+    "vitest": "^4.1.1"
+  }
+}

@@ -1,0 +1,13 @@
+# Netlify: 빌드 결과(dist)만 배포 — 관리자(/admin) 포함 전체 SPA 동일 번들
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# 직접 URL /admin 접속·새로고침 시 index.html 제공 (React 라우트)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

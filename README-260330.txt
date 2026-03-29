@@ -1,0 +1,11 @@
+260330durup-farm — 배포용 소스 폴더
+================================
+이 폴더에서:
+  1) npm install
+  2) npm run build
+완료 후 dist\ 폴더 전체가 Netlify 등에 올리는 정적 사이트입니다.
+
+Netlify(Git 연결): Build command = npm run build, Publish = dist
+환경 변수: .env.example 참고 (VITE_SUPABASE_*)
+
+이미지: public\images\ 에 실제 파일을 두세요.
